@@ -37,6 +37,5 @@ def analyze_random_numbers():
           f"Стандартное отклонение: {stdev_rounded}, Корень из суммы: {sum_sqrt_rounded}")
 
 
-# Пример использования
 if __name__ == "__main__":
     analyze_random_numbers()
